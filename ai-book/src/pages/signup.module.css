@@ -1,0 +1,26 @@
+.authCard {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.authCard .card__header {
+  text-align: center;
+  background-color: #1a365d;
+  color: white;
+  border-radius: 4px 4px 0 0;
+}
+
+.authCard .card__header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.authCard .card__body {
+  padding: 2rem;
+}
+
+@media (max-width: 576px) {
+  .authCard .card__body {
+    padding: 1.5rem;
+  }
+}
